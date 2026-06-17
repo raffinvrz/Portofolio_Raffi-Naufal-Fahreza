@@ -1,0 +1,209 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portofolio | Raffi Naufal Fahreza</title>
+    <style>
+        :root {
+            --primary: #2b6cb0;
+            --primary-light: #ebf8ff;
+            --dark: #2d3748;
+            --light: #f7fafc;
+            --gray: #718096;
+            --border: #e2e8f0;
+        }
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+            color: var(--dark);
+            background-color: #fafafa;
+            line-height: 1.6;
+            padding: 20px 10px;
+        }
+        .container {
+            max-width: 680px;
+            margin: 0 auto;
+            background: #ffffff;
+            padding: 30px 25px;
+            border-radius: 12px;
+            box-shadow: 0 4px 6px -1px rgba(0,0,0,0.05), 0 2px 4px -1px rgba(0,0,0,0.03);
+        }
+        header {
+            text-align: center;
+            border-bottom: 2px solid var(--primary-light);
+            padding-bottom: 25px;
+            margin-bottom: 25px;
+        }
+        h1 {
+            font-size: 24px;
+            color: var(--primary);
+            text-transform: uppercase;
+            letter-spacing: 0.5px;
+            margin-bottom: 6px;
+        }
+        .subtitle {
+            font-size: 15px;
+            color: var(--gray);
+            font-weight: 500;
+            margin-bottom: 15px;
+        }
+        .links-wrapper {
+            display: flex;
+            flex-direction: column;
+            gap: 10px;
+            margin-top: 15px;
+        }
+        .btn-link {
+            display: block;
+            text-align: center;
+            background-color: var(--light);
+            color: var(--dark);
+            text-decoration: none;
+            padding: 12px;
+            border-radius: 8px;
+            font-weight: 600;
+            font-size: 14.5px;
+            border: 1px solid var(--border);
+            transition: all 0.2s ease;
+        }
+        .btn-link:hover {
+            background-color: var(--primary-light);
+            color: var(--primary);
+            border-color: #bee3f8;
+        }
+        .btn-primary {
+            background-color: var(--primary);
+            color: white;
+            border-color: var(--primary);
+        }
+        .btn-primary:hover {
+            background-color: #2c5282;
+            color: white;
+        }
+        .section-title {
+            font-size: 15px;
+            color: var(--primary);
+            text-transform: uppercase;
+            letter-spacing: 0.5px;
+            margin: 25px 0 12px 0;
+            border-left: 3px solid var(--primary);
+            padding-left: 8px;
+        }
+        p.bio {
+            font-size: 13.5px;
+            color: var(--dark);
+            text-align: justify;
+        }
+        .project-card {
+            background: var(--light);
+            border: 1px solid var(--border);
+            padding: 15px;
+            border-radius: 8px;
+            margin-bottom: 12px;
+        }
+        .project-card h4 {
+            font-size: 14px;
+            color: var(--dark);
+            margin-bottom: 4px;
+        }
+        .project-tagline {
+            font-size: 12px;
+            color: var(--gray);
+            font-style: italic;
+            margin-bottom: 8px;
+        }
+        .project-card p {
+            font-size: 13px;
+            color: #4a5568;
+        }
+        .tags {
+            margin-top: 10px;
+        }
+        .tag {
+            display: inline-block;
+            background: #edf2f7;
+            color: #4a5568;
+            font-size: 11px;
+            padding: 2px 6px;
+            border-radius: 4px;
+            margin-right: 4px;
+            margin-bottom: 4px;
+        }
+        footer {
+            text-align: center;
+            font-size: 11px;
+            color: var(--gray);
+            margin-top: 40px;
+            border-top: 1px solid var(--border);
+            padding-top: 15px;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="container">
+        <header>
+            <h1>Raffi Naufal Fahreza</h1>
+            <div class="subtitle">UI/UX Designer & Web Developer</div>
+            <p style="font-size: 13px; color: var(--gray);">raffinaufal.jtb@gmail.com | Karawang, Indonesia</p>
+            
+            <div class="links-wrapper">
+                <!-- LINK UTAMA -->
+                <a href="https://www.linkedin.com/in/raffi-naufal-fahreza" target="_blank" class="btn-link btn-primary">💼 Hubungkan via LinkedIn</a>
+                <a href="mailto:raffinaufal.jtb@gmail.com" class="btn-link">📧 Kirim Email Langsung</a>
+                <a href="#" target="_blank" class="btn-link">📄 Lihat Full CV & PDF Portfolio (Drive)</a>
+            </div>
+        </header>
+
+        <div class="section-title">Tentang Saya</div>
+        <p class="bio">
+            Mahasiswa Informatika Semester 5 di Universitas Singaperbangsa Karawang. Berfokus pada perancangan antarmuka pengguna (UI/UX) menggunakan Figma serta implementasi kode front-end dan back-end (Laravel, Bootstrap) untuk menghasilkan sistem aplikasi web yang intuitif dan responsif.
+        </p>
+
+        <div class="section-title">Portofolio Proyek</div>
+        
+        <div class="project-card">
+            <h4>Sistem Absensi Kelas SMKN 8 Cakrawangsa</h4>
+            <div class="project-tagline">Proyek Mata Kuliah Rekayasa Perangkat Lunak</div>
+            <p>Mendesain konsep sistem dan antarmuka visual intuitif (Login, Dashboard, Form) untuk multi-role menggunakan Figma serta mengelola data otomatisasi laporan absensi.</p>
+            <div class="tags">
+                <span class="tag">UI/UX Design</span><span class="tag">Figma</span><span class="tag">System Architecture</span>
+            </div>
+        </div>
+
+        <div class="project-card">
+            <h4>Website Simple Money Tracker</h4>
+            <div class="project-tagline">Proyek Mata Kuliah Pemrograman Berbasis Web</div>
+            <p>Membangun front-end aplikasi keuangan personal responsif dengan 8 halaman fitur inti menggunakan HTML, CSS, dan Bootstrap secara tepat waktu.</p>
+            <div class="tags">
+                <span class="tag">HTML5</span><span class="tag">CSS3</span><span class="tag">Bootstrap</span><span class="tag">Front-End</span>
+            </div>
+        </div>
+
+        <div class="project-card">
+            <h4>Website Laundry KangCuci Express</h4>
+            <div class="project-tagline">Proyek Mata Kuliah Framework Pemrograman Web</div>
+            <p>Mengembangkan aplikasi web dinamis manajemen transaksi laundry menggunakan framework Laravel backend dan kustomisasi antarmuka Bootstrap.</p>
+            <div class="tags">
+                <span class="tag">Laravel</span><span class="tag">PHP</span><span class="tag">Bootstrap</span><span class="tag">Full-Stack</span>
+            </div>
+        </div>
+
+        <div class="section-title">Keahlian Utama</div>
+        <div class="tags" style="margin-top: 5px;">
+            <span class="tag">Figma</span><span class="tag">Canva</span><span class="tag">HTML/CSS</span><span class="tag">Bootstrap</span>
+            <span class="tag">Laravel (PHP)</span><span class="tag">C++</span><span class="tag">Teamwork</span><span class="tag">Public Speaking</span>
+        </div>
+
+        <footer>
+            &copy; 2026 Raffi Naufal Fahreza. Built for digital portfolio presentation.
+        </footer>
+    </div>
+
+</body>
+</html>
